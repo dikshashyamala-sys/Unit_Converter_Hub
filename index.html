@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Unit Converter Hub</h1>
+        <p>Convert your measurements easily</p>
+
+        <a href="documentation.pdf"
+           target="_blank"
+           class="documentation">
+           Documentation
+        </a>
+    </header>
+
+    <main class="container">
+
+        <h2>Choose Conversion</h2>
+
+        <select id="category">
+            <option value="length">Length</option>
+            <option value="weight">Weight</option>
+            <option value="temperature">Temperature</option>
+            <option value="time">Time</option>
+        </select>
+
+        <div class="converter">
+
+            <div class="input-group">
+                <label>Enter Value</label>
+                <input type="number" id="inputValue"
+                       placeholder="Enter value">
+            </div>
+
+            <div class="input-group">
+                <label>From</label>
+                <select id="fromUnit"></select>
+            </div>
+
+            <div class="input-group">
+                <label>To</label>
+                <select id="toUnit"></select>
+            </div>
+
+            <button onclick="convertUnit()">Convert</button>
+
+            <div class="result">
+                <h3>Converted Result</h3>
+                <p id="result">Your result will appear here</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Unit Converter Hub | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
